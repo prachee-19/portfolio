@@ -1,0 +1,81 @@
+body {
+  font-family: 'Segoe UI', sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #f5f9ff;
+  color: #333;
+}
+
+header, nav, h1, h2, h3 {
+  text-align: center;
+}
+
+nav a {
+  text-decoration: none;
+  margin: 0 10px;
+  color: #0077cc;
+  font-weight: bold;
+  transition: color 0.3s;
+}
+
+nav a:hover {
+  color: #005fa3;
+}
+
+section, pre, p {
+  padding: 20px;
+  margin: auto;
+  max-width: 900px;
+  line-height: 1.6;
+  background: #ffffff;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+  margin-top: 20px;
+}
+
+hr {
+  border: 0;
+  height: 2px;
+  background: linear-gradient(to right, #4a90e2, transparent);
+  margin: 20px auto;
+  max-width: 600px;
+}
+
+ul {
+  text-align: center;
+  padding: 0;
+  list-style: none;
+}
+
+ul a {
+  display: inline-block;
+  padding: 10px 15px;
+  margin: 5px;
+  border-radius: 6px;
+  background-color: #e3f2fd;
+  text-decoration: none;
+  color: #0077cc;
+  font-weight: bold;
+}
+
+ul a:hover {
+  background-color: #cde4fb;
+}
+
+h1, h2 {
+  color: #2a5d9f;
+}
+
+/* Animate Intro */
+.fade-in {
+  opacity: 0;
+  transform: translateY(20px);
+  animation: fadeIn 1s forwards;
+}
+
+@keyframes fadeIn {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
